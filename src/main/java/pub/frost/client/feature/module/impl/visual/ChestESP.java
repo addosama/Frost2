@@ -1,11 +1,8 @@
 package pub.frost.client.feature.module.impl.visual;
 
 import imgui.ImGui;
-import imgui.ImVec2;
 import javax.vecmath.Matrix4f;
 
-import javafx.scene.chart.Axis;
-import net.minecraft.block.BlockChest;
 import net.minecraft.tileentity.TileEntity;
 import net.minecraft.util.AxisAlignedBB;
 import net.minecraft.util.BlockPos;

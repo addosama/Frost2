@@ -16,7 +16,8 @@ public class MixinGuiIngameForge {
             at = @At(
                     value = "INVOKE",
                     target = "Lnet/minecraftforge/client/GuiIngameForge;renderCrosshairs(II)V"
-            )
+            ),
+            remap = false
     )
     public void preRenderCrosshair(float partialTicks, CallbackInfo ci) {
         ClientRenderContext.draw(

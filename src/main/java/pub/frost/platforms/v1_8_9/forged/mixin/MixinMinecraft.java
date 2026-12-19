@@ -46,7 +46,8 @@ public abstract class MixinMinecraft {
             at = @At(
                     value = "INVOKE",
                     target = "Lorg/lwjgl/input/Mouse;next()Z"
-            )
+            ),
+            remap = false
     )
     private boolean handleMouse() {
         while (Mouse.next()) {
@@ -76,7 +77,8 @@ public abstract class MixinMinecraft {
             at = @At(
                     value = "INVOKE",
                     target = "Lorg/lwjgl/input/Keyboard;next()Z"
-            )
+            ),
+            remap = false
     )
     private boolean handleKeyboard() {
         while (Keyboard.next()) {
