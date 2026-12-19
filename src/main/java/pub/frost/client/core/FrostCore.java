@@ -55,9 +55,6 @@ public final class FrostCore implements Initializer {
         eventBus = new EventBus();
         inputManager = new InputManager();
 
-        registerToInputManager(registerToEventBus(
-                ClientRenderContext.getInstance()
-        ));
         bindableManager = registerToEventBus(registerToInputManager(
                 new BindableManager()
         ));

@@ -47,9 +47,7 @@ public class MixinEntityRenderer {
     )
     private void postRender(float partialTicks, long nanoTime, CallbackInfo ci) {
         FrostCore.getHelpers().getGameStateListener().setCurrent(EnumGameState.PostRender);
-        ClientRenderContext.draw(
-                () -> FrostCore.getEventBus().call(new EventPostRender(partialTicks))
-        );
+        ClientRenderContext.drawScreen(partialTicks);
     }
 
     @Inject(

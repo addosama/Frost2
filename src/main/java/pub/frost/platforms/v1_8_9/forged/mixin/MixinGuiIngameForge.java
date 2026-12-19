@@ -20,8 +20,6 @@ public class MixinGuiIngameForge {
             remap = false
     )
     public void preRenderCrosshair(float partialTicks, CallbackInfo ci) {
-        ClientRenderContext.draw(
-                () -> FrostCore.getEventBus().call(new EventRender2D(partialTicks))
-        );
+        ClientRenderContext.drawOverlay(partialTicks);
     }
 }
